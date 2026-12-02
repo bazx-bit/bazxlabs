@@ -1,8 +1,8 @@
 {
   "day": 34,
   "started_at": "2026-09-30T13:50:55.216555",
-  "last_tick": "2026-12-02T13:50:11.997616+05:30",
-  "total_sent": 264,
+  "last_tick": "2026-12-02T14:59:59.944618+05:30",
+  "total_sent": 265,
   "total_received": 0,
   "total_rescued": 5,
   "threads": {
@@ -39,11 +39,11 @@
       "name": "Live Ad Spend Velocity & Anomaly Alerter",
       "direction": "inbound",
       "partner_key": "SEED_3",
-      "stage_idx": 14,
+      "stage_idx": 15,
       "subject": "Month Two Engineering Retainer - Ad Spend Velocity",
-      "last_msg_id": "<179595908249.2194.1509392566502551319@bazxlabs.com>",
-      "last_timestamp": "2026-11-29T19:01:20.984974+05:30",
-      "send_after": "2026-11-29T19:09:20.984974+05:30",
+      "last_msg_id": "<179620379901.2208.26068806779002917@gmail.com>",
+      "last_timestamp": "2026-12-02T14:59:50.733527+05:30",
+      "send_after": "2026-12-02T15:07:50.733527+05:30",
       "status": "ready_to_start",
       "history": [],
       "cycle": 3
