@@ -1,8 +1,8 @@
 {
   "day": 34,
   "started_at": "2026-09-30T13:50:55.216555",
-  "last_tick": "2026-12-03T17:10:50.441311+05:30",
-  "total_sent": 277,
+  "last_tick": "2026-12-03T18:08:25.894724+05:30",
+  "total_sent": 278,
   "total_received": 0,
   "total_rescued": 5,
   "threads": {
@@ -81,11 +81,11 @@
       "name": "High-Concurrency Shopify Feed Sync",
       "direction": "outbound",
       "partner_key": "SEED_6",
-      "stage_idx": 13,
+      "stage_idx": 14,
       "subject": "Shopify inventory synchronization retainer",
-      "last_msg_id": "<179627483722.2467.8872309511064279244@bazxlabs.com>",
-      "last_timestamp": "2026-12-03T10:43:54.557249+05:30",
-      "send_after": "2026-12-03T12:22:54.557249+05:30",
+      "last_msg_id": "<179630150483.2402.15789594147518479785@gmail.com>",
+      "last_timestamp": "2026-12-03T18:08:06.230854+05:30",
+      "send_after": "2026-12-03T20:00:06.230854+05:30",
       "status": "ready_to_start",
       "history": [],
       "cycle": 3
