@@ -1,8 +1,8 @@
 {
   "day": 34,
   "started_at": "2026-09-30T13:50:55.216555",
-  "last_tick": "2026-12-03T12:28:50.138221+05:30",
-  "total_sent": 273,
+  "last_tick": "2026-12-03T13:26:53.763283+05:30",
+  "total_sent": 274,
   "total_received": 0,
   "total_rescued": 5,
   "threads": {
@@ -67,11 +67,11 @@
       "name": "HubSpot & CRM Bi-directional Sync",
       "direction": "outbound",
       "partner_key": "SEED_5",
-      "stage_idx": 13,
+      "stage_idx": 14,
       "subject": "HubSpot webhook integration sprint",
-      "last_msg_id": "<179621116402.2208.14819394194533500489@bazxlabs.com>",
-      "last_timestamp": "2026-12-02T17:02:39.725998+05:30",
-      "send_after": "2026-12-02T17:14:39.725998+05:30",
+      "last_msg_id": "<179628461231.2467.535215584679510885@gmail.com>",
+      "last_timestamp": "2026-12-03T13:26:49.326358+05:30",
+      "send_after": "2026-12-03T15:54:49.326358+05:30",
       "status": "ready_to_start",
       "history": [],
       "cycle": 3
