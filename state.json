@@ -1,8 +1,8 @@
 {
   "day": 34,
   "started_at": "2026-09-30T13:50:55.216555",
-  "last_tick": "2026-12-03T14:12:31.447550+05:30",
-  "total_sent": 275,
+  "last_tick": "2026-12-03T16:28:26.615647+05:30",
+  "total_sent": 276,
   "total_received": 0,
   "total_rescued": 5,
   "threads": {
@@ -109,11 +109,11 @@
       "name": "Semiconductor ATE STDF Wafer Test Log Parser",
       "direction": "outbound",
       "partner_key": "SEED_8",
-      "stage_idx": 12,
+      "stage_idx": 13,
       "subject": "Semiconductor STDF binary parser engineering retainer",
-      "last_msg_id": "<179619961110.2208.2417890194574477673@gmail.com>",
-      "last_timestamp": "2026-12-02T13:50:04.971125+05:30",
-      "send_after": "2026-12-02T22:21:04.971125+05:30",
+      "last_msg_id": "<179629550575.2402.7512164226320709352@bazxlabs.com>",
+      "last_timestamp": "2026-12-03T16:28:16.692844+05:30",
+      "send_after": "2026-12-03T18:57:16.692844+05:30",
       "status": "ready_to_start",
       "history": [],
       "cycle": 3
