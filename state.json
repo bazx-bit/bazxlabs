@@ -1,8 +1,8 @@
 {
   "day": 34,
   "started_at": "2026-09-30T13:50:55.216555",
-  "last_tick": "2026-12-04T14:05:12.523223+05:30",
-  "total_sent": 284,
+  "last_tick": "2026-12-04T15:12:03.847807+05:30",
+  "total_sent": 285,
   "total_received": 0,
   "total_rescued": 5,
   "threads": {
@@ -53,11 +53,11 @@
       "name": "Sitemap & Real-Time Indexation Monitor",
       "direction": "inbound",
       "partner_key": "SEED_4",
-      "stage_idx": 15,
+      "stage_idx": 16,
       "subject": "Publisher Indexation Retainer Kickoff - Google Search Console",
-      "last_msg_id": "<179628112943.2467.10063287178328178165@gmail.com>",
-      "last_timestamp": "2026-12-03T12:28:47.287012+05:30",
-      "send_after": "2026-12-03T23:27:47.287012+05:30",
+      "last_msg_id": "<179637732251.2842.7075241519442795222@bazxlabs.com>",
+      "last_timestamp": "2026-12-04T15:11:56.859327+05:30",
+      "send_after": "2026-12-04T17:01:56.859327+05:30",
       "status": "ready_to_start",
       "history": [],
       "cycle": 3
