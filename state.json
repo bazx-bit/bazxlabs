@@ -1,8 +1,8 @@
 {
   "day": 34,
   "started_at": "2026-09-30T13:50:55.216555",
-  "last_tick": "2026-12-04T15:12:03.847807+05:30",
-  "total_sent": 285,
+  "last_tick": "2026-12-04T15:25:44.155590+05:30",
+  "total_sent": 286,
   "total_received": 0,
   "total_rescued": 5,
   "threads": {
@@ -25,11 +25,11 @@
       "name": "AI Overviews & Perplexity Citation Tracker",
       "direction": "inbound",
       "partner_key": "SEED_2",
-      "stage_idx": 16,
+      "stage_idx": 17,
       "subject": "Month Two Retainer Kickoff - AI Overviews & Perplexity",
-      "last_msg_id": "<179629804954.2402.9154271785652680312@bazxlabs.com>",
-      "last_timestamp": "2026-12-03T17:10:44.051899+05:30",
-      "send_after": "2026-12-04T00:53:44.051899+05:30",
+      "last_msg_id": "<179637814301.2191.13661487137646735475@gmail.com>",
+      "last_timestamp": "2026-12-04T15:25:38.490899+05:30",
+      "send_after": "2026-12-04T15:36:38.490899+05:30",
       "status": "ready_to_start",
       "history": [],
       "cycle": 3
